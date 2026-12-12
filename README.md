@@ -19,14 +19,14 @@ After adjustment for age, sex, and comorbidities (negative binomial regression):
 | Outpatient visits | 2.48 | **1.68 (1.65–1.71)** |
 
 Diabetes was independently associated with ~63–68% higher utilization. Roughly half
-the crude admission association was explained by confounding — visible in the
+the crude admission association was explained by confounding - visible in the
 crude→adjusted shrinkage.
 
 ## Study design
 
 - **Design:** retrospective comparative cohort. Baseline 2008, index 2009-01-01,
   follow-up 2009.
-- **Population:** 80,988 beneficiaries — aged ≥ 65, alive at index, continuously
+- **Population:** 80,988 beneficiaries - aged ≥ 65, alive at index, continuously
   enrolled (Part A & B) in 2008. (From 116,352 at baseline; see attrition in the report.)
 - **Exposure:** diabetes at baseline (`SP_DIABETES`).
 - **Outcomes:** counts of 2009 inpatient admissions (primary) and outpatient visits.
@@ -53,12 +53,12 @@ tests/testthat/                # data-quality tests
 ## Reproducibility & workflow
 
 - **Environment** pinned with [`renv`](https://rstudio.github.io/renv/) (`renv.lock`).
-- **Data never committed** — regenerated from `data-raw/download_desynpuf.R`.
+- **Data never committed** - regenerated from `data-raw/download_desynpuf.R`.
 - **Data-quality tests** (`testthat`) encode the protocol's checks (age ≥ 65,
   clean exposure, unique IDs, non-negative integer outcomes).
 - **CI** (GitHub Actions) rebuilds the whole pipeline from scratch on a clean runner
   and runs the tests on every push/PR; `main` is protected and requires a green check.
-- **Protocol** was committed and tagged (`protocol-v1.0`) **before** results — the RWE
+- **Protocol** was committed and tagged (`protocol-v1.0`) **before** results - the RWE
   analog of pre-registration.
 
 ## Reproduce it
