@@ -1,4 +1,4 @@
-# Diabetes and Healthcare Utilization — a Claims-Based RWE Study in R
+# Diabetes and Healthcare Utilization - a Claims-Based RWE Study in R
 
 A reproducible, enterprise-workflow real-world-evidence (RWE) study estimating the
 association between diabetes and 2009 healthcare utilization among Medicare
